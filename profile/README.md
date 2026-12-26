@@ -12,11 +12,9 @@ Mitakt pulls every workout, route and heartbeat off your watch and keeps it in o
 
 Mitakt is in open beta.
 
-| | |
-|---|---|
-| Android | [Google Play](https://play.google.com/store/apps/details?id=com.mitakt.eigner) or [F-Droid](https://fdroid.mitakt.com) |
-| iPhone | [TestFlight](https://testflight.apple.com/join/Wa5aA8MQ) |
-| Browser | [Web app](https://eigner.mitakt.com) |
+- **Android:** [Google Play](https://play.google.com/store/apps/details?id=com.mitakt.eigner) or [F-Droid](https://fdroid.mitakt.com)
+- **iPhone:** [TestFlight](https://testflight.apple.com/join/Wa5aA8MQ)
+- **Browser:** [Web app](https://eigner.mitakt.com)
 
 ## Where is the code?
 
